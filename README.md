@@ -38,6 +38,8 @@ As opções e as velocidades por canal ficam no armazenamento do próprio Chrome
 | `storage` | guardar as opções e as velocidades |
 | `scripting` | ligar a extensão nas abas do YouTube que já estavam abertas quando ela foi instalada |
 
+Detalhes na [política de privacidade](PRIVACY.md).
+
 ## Por que o Shorts pulava
 
 Cada Short ocupa a altura da janela. Quando essa altura muda (tela cheia do Chrome, barra de favoritos, uma barra de aviso que aparece e some), o Chrome reposiciona a lista para manter o mesmo Short na tela. Logo em seguida, o YouTube calcula qual Short está visível dividindo a posição da rolagem pela altura **antiga** de cada Short. O erro cresce a cada Short da fila e logo passa de meio Short: o YouTube conclui que você rolou e troca de vídeo.
