@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/32.png" alt="">
+    <h1>RK Tec para YouTube</h1>
+  </header>
+
+  <section>
+    <label class="row">
+      <span class="txt"><b>🖥️ Tela máxima</b><small>Vídeo ocupa a janela · Alt+Shift+M · Esc sai</small></span>
+      <input type="checkbox" data-key="max"><i class="sw"></i>
+    </label>
+    <label class="row">
+      <span class="txt"><b>🚫 Esconder Shorts</b><small>Feed, busca, menu lateral e abas</small></span>
+      <input type="checkbox" data-key="noShorts"><i class="sw"></i>
+    </label>
+    <label class="row">
+      <span class="txt"><b>🧹 Esconder recomendados</b><small>Lateral e telas finais (chat da live fica)</small></span>
+      <input type="checkbox" data-key="noRecs"><i class="sw"></i>
+    </label>
+    <label class="row">
+      <span class="txt"><b>⏩ Velocidade por canal</b><small>Mude a velocidade e ela fica salva pro canal</small></span>
+      <input type="checkbox" data-key="speedByChannel"><i class="sw"></i>
+    </label>
+    <label class="row">
+      <span class="txt"><b>🔒 Shorts sem pular</b><small>Janela mudando de tamanho não troca o Short</small></span>
+      <input type="checkbox" data-key="lockShorts"><i class="sw"></i>
+    </label>
+  </section>
+
+  <section id="speeds" hidden>
+    <div class="now" id="now"></div>
+    <details>
+      <summary>Canais salvos (<span id="count">0</span>)</summary>
+      <ul id="list"></ul>
+    </details>
+  </section>
+
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
